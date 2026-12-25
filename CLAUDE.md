@@ -67,7 +67,7 @@ Test through Krowi_AchievementFilter, not with `Deploy.ps1` from this repo: that
 
 1. Commit the change on this repo's branch.
 2. In a Krowi_AchievementFilter worktree (`New-Worktree.ps1`), point the submodule at it: `git -C Libs\Krowi_ProgressBar fetch "E:\World of Warcraft Addon Development\Krowi_Libraries\Krowi_ProgressBar" <branch>`, then `git -C Libs\Krowi_ProgressBar checkout FETCH_HEAD`.
-3. Deploy that worktree (Retail, then `-Client Classic`), ask Krowi to `/reload`, and run `Read-GameErrors.ps1` from it. Exercise the category tooltip (hover a category in the achievement window) and the summary bars.
+3. Deploy that worktree (Retail, then `-Client Classic`), `/reload` with the kit's `Send-GameInput.ps1`, and run `Read-GameErrors.ps1` from it. Exercise the category tooltip (hover a category in the achievement window) and the summary bars.
 4. Put the submodule pointer back before anything is committed there; the bump goes into Krowi_AchievementFilter's own PR after the release.
 
 Krowi_AchievementFilter loads on Retail, Mists and Titan only; no Krowi addon loads this library on Era or Anniversary, which the TOC claims.
